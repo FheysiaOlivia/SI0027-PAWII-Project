@@ -28,6 +28,7 @@ exports.register = async (req, res) => {
     });
   }
 };
+
 exports.login = async (req, res) => {
   try {
     // Ambil username & password dari req.body
@@ -65,4 +66,3 @@ exports.login = async (req, res) => {
     });
   }
 };
-res.json({token});

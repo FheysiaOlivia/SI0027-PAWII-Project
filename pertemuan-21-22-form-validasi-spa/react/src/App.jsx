@@ -28,7 +28,7 @@ function DaftarMahasiswaPage() {
   }
 
   const mahasiswaTersaring = mahasiswa.filter((m) =>
-    m.nama.toLowerCase().includes(keyword.toLowerCase())
+    m.nama.toLowerCase().includes(keyword.toLowerCase()),
   );
 
   return (
