@@ -11,14 +11,16 @@ const express = require("express");
 const app = express();
 const PORT = 3000;
 
-// TODO 1: lengkapi data produk
 const produk = [
-  // { nama: "Laptop", harga: 8500000 },
+  { nama: "Laptop", harga: 8500000 },
+  { nama: "Mouse Wireless", harga: 150000 },
+  { nama: "Keyboard Mekanik", harga: 650000 },
 ];
 
 function renderHalamanProduk(daftarProduk) {
-  // TODO 2: bangun string HTML dari daftarProduk
-  const itemHtml = ""; // ganti dengan map() daftarProduk menjadi <li>...</li>
+  const itemHtml = daftarProduk
+    .map((p) => `<li>${p.nama} - Rp${p.harga.toLocaleString("id-ID")}</li>`)
+    .join("");
 
   return `
     <html>

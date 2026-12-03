@@ -13,15 +13,18 @@ const PORT = 4000;
 
 app.use(cors());
 
-// TODO 1: lengkapi data produk
 const produk = [
-  // { nama: "Laptop", harga: 8500000 },
+  { nama: "Laptop", harga: 8500000 },
+  { nama: "Mouse Wireless", harga: 150000 },
+  { nama: "Keyboard Mekanik", harga: 650000 },
 ];
 
 app.get("/api/produk", (req, res) => {
-  // TODO 2: kirim `produk` sebagai response JSON
+  res.json(produk);
 });
 
 app.listen(PORT, () => {
-  console.log(`Backend API decoupled berjalan di http://localhost:${PORT}/api/produk`);
+  console.log(
+    `Backend API decoupled berjalan di http://localhost:${PORT}/api/produk`,
+  );
 });
